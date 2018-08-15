@@ -44,3 +44,5 @@ Version Control
 * git log (all commits, messages, and commit unique identifiers)
 * git diff HEAD (compare with most recent version, at the 'head' of the repository)
 * git diff HEAD~3 (compare with most recent version, at the 'head' of the repository)
+RESTORE code:
+* git checkout HEAD filename (e.g. git checkout HEAD plot_precipitation_climatology.py)
