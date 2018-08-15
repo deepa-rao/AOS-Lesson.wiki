@@ -15,3 +15,9 @@ Before opening Jupyter Notebook for the project, first 'source activate env_name
 
 Visualization
 * [cmocean](https://matplotlib.org/cmocean/)
+
+Python Debugging with the **pdb** function
+* import pdb #python debugging 
+* 'pdb.set_trace()' #put a 'tracer' into code to help with debugging while in the command line.
+* type 'n' for next line
+* At the pdb checkpoint, you can look into code like 'month' or 'print(cube)' to figure out if the files are loading properly, the input parameters are good, etc.
