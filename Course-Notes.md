@@ -11,4 +11,6 @@ Create an environment for each project to install your packages. Project-specifi
 * cat environment.yml (look at what's in the environment)
 * source activate pyaos-lesson (active the environment you want to use; use 'source' when in bash, use just 'active name' when in python)
 
+Before opening Jupyter Notebook for the project, first 'source activate env_name' in bash shell. Then, open the notebook within the specific environment, rather than the base environment, which now has all of your necessary packages.
+
 
