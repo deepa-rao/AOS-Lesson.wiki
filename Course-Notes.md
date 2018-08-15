@@ -8,7 +8,7 @@ Create an environment for each project to install your packages. Project-specifi
 
 * conda info --envs (check what environments you have)
 * conda env export -n pyaos-lesson -f environment.yml (export environment)
-* cat environment.yml (look at what's in the environment)
+* cat environment.yml (look at what's in the environment .yml file you just created)
 * source activate pyaos-lesson (active the environment you want to use; use 'source' when in bash, use just 'active name' when in python)
 
 Before opening Jupyter Notebook for the project, first 'source activate env_name' in bash shell. Then, open the notebook within the specific environment, rather than the base environment, which now has all of your necessary packages.
