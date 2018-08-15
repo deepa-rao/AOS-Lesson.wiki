@@ -1,3 +1,14 @@
 Welcome to the AOS-Lesson wiki!
 
 * [Anaconda](https://anaconda.org/)
+* [Community curated packages for installation (checked version, etc.)](https://conda-forge.org/)
+Add this to the command line: 'conda config --add channels conda-forge' to check forge for the latest installation when downloading a package
+
+Create an environment for each project to install your packages. Project-specific and can control the versions better. You can send this .yml environment file to share the environment you are using for a project and they can download the same material. This is good for sharing, documentation, and checking your versions of packages. 
+
+* conda info --envs (check what environments you have)
+* conda env export -n pyaos-lesson -f environment.yml (export environment)
+* cat environment.yml (look at what's in the environment)
+* source activate pyaos-lesson (active the environment you want to use; use 'source' when in bash, use just 'active name' when in python)
+
+
