@@ -33,3 +33,11 @@ Using **argparse** to run your python script from the shell:
 * has its own syntax separate from python, since it is used as an interface to connect bash shell script (terminal) to your python script.
 * Added the option to add gridlines (T/F), when you change the default code to include the option of 
 * 'python plot_precipitation_climatology.py data/pr_Amon_ACCESS1-3_historical_r1i1p1_200101-200512.nc  Aug --gridlines test.png'
+
+Version Control
+* git
+* git init (initialize git control)
+* git status (check status)
+* git add 'filename'
+* git commit -m "Initial commit of precip script"
+* git diff (look at the difference between versions of the code)
