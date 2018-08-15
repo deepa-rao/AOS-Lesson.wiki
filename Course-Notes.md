@@ -41,3 +41,4 @@ Version Control
 * git add 'filename'
 * git commit -m "Initial commit of precip script"
 * git diff (look at the difference between versions of the code)
+* git log
