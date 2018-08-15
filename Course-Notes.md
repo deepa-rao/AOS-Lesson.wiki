@@ -46,3 +46,9 @@ Version Control
 * git diff HEAD~3 (compare with most recent version, at the 'head' of the repository)
 RESTORE code:
 * git checkout HEAD filename (e.g. git checkout HEAD plot_precipitation_climatology.py)
+To connect to online GitHub repository:
+* create the online repository on github, and get the https:// link
+In the terminal, type:
+* git remote add origin 'link'
+You can call it whatever you want, but the 'origin' is the online repo that your local files are being stored in
+* git push origin master (push the origin to master)
