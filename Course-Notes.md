@@ -52,3 +52,6 @@ In the terminal, type:
 * git remote add origin 'link'
 You can call it whatever you want, but the 'origin' is the online repo that your local files are being stored in
 * git push origin master (push the origin to master)
+
+Data Provenance:
+* pip install cmdline-provenance (install the command-line provenance -- append history attribute of the netCDF file to include a record of the changes made)
