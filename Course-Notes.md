@@ -21,3 +21,10 @@ Python Debugging with the **pdb** function
 * 'pdb.set_trace()' #put a 'tracer' into code to help with debugging while in the command line.
 * type 'n' for next line
 * At the pdb checkpoint, you can look into code like 'month' or 'print(cube)' to figure out if the files are loading properly, the input parameters are good, etc.
+
+
+Order of Operations:
+1. Test code in python notebook
+2. Write functions to modularize code and clean it up
+3. Create a .py script of code so that you can run it outside of the notebook, more efficiently
+4. Debugging all the time!
